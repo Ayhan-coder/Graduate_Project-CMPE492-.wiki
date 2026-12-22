@@ -30,7 +30,6 @@ Developed as a Senior Capstone Graduation Project (**CMPE 492 — Spring 2026**)
 
 ## 👥 Team
 
-Ali Ayhan Günder¹ · Berat Enes Dadak² · Efe Batur Giritli² · Yekta Said Can²
-¹ Boğaziçi University, Computer Engineering · ² Tatilsepeti R&D Center
+Ali Ayhan Günder
 
 **Advisor:** Prof. Dr. Fatih Alagöz · **Compute:** Boğaziçi HPC, SSB / TÜBİTAK BİLGEM EVREN, Tatilsepeti R&D
